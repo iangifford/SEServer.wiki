@@ -12,8 +12,8 @@ __Params:__
 
 
 __Returns:__
-- `JSON array of all pets, with the ids being the keys and the names being the values.`
-- `example`: <br>
+- JSON array of all pets, with the ids being the keys and the names being the values.
+  - `example`: <br>
 ```
 {
     "287a-28be":"Fluffy",
