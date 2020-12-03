@@ -25,3 +25,7 @@ __Returns:__
   - type: String
 - `email`
   - type: String
+- `phone_number`
+  - type: String
+- `address`
+  - type: String
