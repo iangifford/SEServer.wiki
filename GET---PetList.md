@@ -12,12 +12,11 @@ __Params:__
 
 
 __Returns:__
-- `list of all pets in form of dictionary`
+- `list of all pets, with the ids being the keys and the names being the values.`
 - `example`: <br>
 ```
-{"287a-28be":
-    {"name":Fluffy,"attributes":"{"aggressive":False}"},
-"8ae5-b36f":
-    {"name":"Spot","attributes":"{"aggressive":True}"}
+{
+    "287a-28be":"Fluffy",
+    "8ae5-b36f":"Spot"
 }
 ```
