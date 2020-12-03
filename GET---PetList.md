@@ -12,7 +12,7 @@ __Params:__
 
 
 __Returns:__
-- `list of all pets, with the ids being the keys and the names being the values.`
+- `JSON array of all pets, with the ids being the keys and the names being the values.`
 - `example`: <br>
 ```
 {
