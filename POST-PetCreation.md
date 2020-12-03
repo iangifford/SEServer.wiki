@@ -1,9 +1,7 @@
 
-
-URL: /petcreation
-Method: POST
-Params:
-
+__URL:__ `/petcreation`<br>
+__Method:__ `POST`<br>
+__Params:__
     id
         type: String
         description: Pet id
