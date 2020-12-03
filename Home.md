@@ -1,1 +1,1 @@
-Welcome to the SEServer wiki!
+[GET petinfo](https://github.com/iangifford/SEServer/wiki/GET-petinfo)
