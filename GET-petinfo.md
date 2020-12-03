@@ -13,6 +13,7 @@ __Params:__
   - type: String 
   - Authorization Token
   - example: `8ac3-d3ea`
+
 __Returns:__
 - `name`
   - type: String
