@@ -9,11 +9,15 @@ __Params:__
   - type: String
   - description: Authorization token
   - example: `2876-23a2`
-- `pet_id`
-  - type: String
-  - description: Pet Id
-  - example: `2876-23a2`
+
 
 __Returns:__
 - `list of all pets in form of dictionary`
-- `example`: {"name":Fluffy,"Aggressive":False}
+- `example`: <br>
+```
+{"287a-28be":
+    {"name":Fluffy,"attributes":"{"aggressive":False}"},
+"8ae5-b36f":
+    {"name":"Spot","attributes":"{"aggressive":True}"}
+}
+```
