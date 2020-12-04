@@ -5,7 +5,7 @@ __Params:__
 
     id
         type: String
-        description: Pet id
+        description: Owner id
         example: 1f32-1ea0
     name
         type: String
