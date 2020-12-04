@@ -3,7 +3,7 @@
 [POST - /petcreation](https://github.com/iangifford/SEServer/wiki/POST-PetCreation)<br>
 [GET - /petlist](https://github.com/iangifford/SEServer/wiki/GET---PetList)<br>
 [PUT - /petmodify](https://github.com/iangifford/SEServer/wiki/PUT----petmodify)<br>
-[DELETE - /petdelete]()<br>
+[DELETE - /petdelete](https://github.com/iangifford/SEServer/wiki/DELETE----petdelete)<br>
 # ACCOUNT ENDPOINTS
 [POST - /account/login](https://github.com/iangifford/SEServer/wiki/POST---login)<br>
 [GET - /accountinfo](https://github.com/iangifford/SEServer/wiki/GET-accountinfo)<br>
