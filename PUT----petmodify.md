@@ -3,6 +3,9 @@ __Method:__ `PUT`<br>
 
 __Params:__
 - `id`
+  - type: String
+  - description: Valid ID of the user that owns the pet
+- `pet_id`
     - type: String
     - description: Valid ID of the pet you're trying to update the info for
 - `name`
