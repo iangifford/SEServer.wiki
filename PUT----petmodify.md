@@ -17,4 +17,4 @@ __Returns:__
 - `msg`
     - type: String
     - description: Success or Failure message along with corresponding HTTP status code
-    - Example: `Pet Information Modified` 200 
+    - Example: `Pet Information Modified` 201 
