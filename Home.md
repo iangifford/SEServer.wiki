@@ -11,3 +11,4 @@
 [PUT - /accountmodify](https://github.com/iangifford/SEServer/wiki/PUT-accountmodify)
 # JOB ENDPOINTS
 [POST - /jobcreation](https://github.com/iangifford/SEServer/wiki/POST---JobCreation)
+[GET - /jobinfo](https://github.com/iangifford/SEServer/wiki/GET-JobInfo)
