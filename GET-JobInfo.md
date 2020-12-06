@@ -1,7 +1,7 @@
 
-__URL:__ `/petcreation`<br>
+__URL:__ `/jobinfo`<br>
 # NOTE - RETURNS JOB AS LONG AS THE ID YOU PROVIDE IS EITHER THE OWNER OR THE SITTER. 
-__Method:__ `POST`<br>
+__Method:__ `GET`<br>
 __Params:__
 - `id`
   - type: String
