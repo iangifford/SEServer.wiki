@@ -1,0 +1,70 @@
+
+__URL:__ `/petcreation`<br>
+# NOTE - RETURNS JOB AS LONG AS THE ID YOU PROVIDE IS EITHER THE OWNER OR THE SITTER. 
+__Method:__ `POST`<br>
+__Params:__
+- `id`
+  - type: String
+  - description: ID of a user who is either the owner or sitter of the job
+  - example: `1f32-1ea0`
+- `auth`
+  - type: String
+  - description: Valid authentication token
+  - example: `8a4e-923b`
+- `job_id`
+  - type: String
+  - description: ID of the job 
+  - example: `1f32-1ea0`
+__Returns:__
+- `location`
+  - type: String
+  - description: Address for the job
+  - example: `1234 Pine Way, Baltimore, Maryland 12345`
+- `lat`
+  - type: Float
+  - description: Float for the latitude of the job
+  - example: `40.39224`
+- `long`
+  - type: Float
+  - description: Float for the longitude of the job
+  - example: `40.39224`
+- `is_at_owner`
+  - type: Boolean
+  - description: Whether the job is at the owner's location or not
+  - example: `True`
+- `start_datetime`
+  - type: String
+  - description: Start date + time of the job in the format of your choosing (However is easiest for you to parse in the app)
+  - example: `12/04/2020 21:30`
+- `end_datetime`
+  - type: String
+  - description: End date + time in the format of your choosing (However is easiest for you to parse in the app)
+  - example: `12/04/2020 23:30`
+- `pet_id`
+  - type: String
+  - description: Valid ID of the pet which the job is for
+  - example: `8a4e-923b`
+- `details`
+  - type: String
+  - description: String with any additional information about the job that the user wants to supply.
+  - example: `Key is under the mat. Feed twice a day and refill water bowl.`
+- `accepted`
+  - type: Boolean
+  - description: Whether or not the job has been accepted
+  - example: `True`
+- `canceled`
+  - type: Boolean
+  - description: Whether or not the job has been canceled
+  - example: `False`
+- `owner_name`
+  - type: String
+  - description: First name of the owner for the job
+  - example: `Bob`
+- `sitter_name`
+  - type: String
+  - description: First name of the sitter for the job, or "No Sitter" otherwise (This way, you can always display the name, and if there is no sitter, it's evident)
+  - example: `Joe`
+- `success`
+  - type: Boolean
+  - description: Whether or not the request was successful
+  - example: `True`
