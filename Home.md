@@ -9,3 +9,5 @@
 [GET - /accountinfo](https://github.com/iangifford/SEServer/wiki/GET-accountinfo)<br>
 [POST - /accountcreate](https://github.com/iangifford/SEServer/wiki/POST-accountcreate)<br>
 [PUT - /accountmodify](https://github.com/iangifford/SEServer/wiki/PUT-accountmodify)
+# JOB ENDPOINTS
+[POST - /jobcreation](https://github.com/iangifford/SEServer/wiki/POST---JobCreation)
